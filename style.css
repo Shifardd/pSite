@@ -1,0 +1,45 @@
+:root {
+  --light: #F9F7F7;
+  --light-blue: #DBE2EF;
+  --blue: #3F72AF;
+  --dark-blue: #112D4E;
+  --monospace: "Roboto Mono", monospace;
+  --serif: "PT Serif", serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--monospace);
+}
+
+
+header {
+  background-color: var(--light-blue) !important;
+}
+
+main {
+  width: 100vw;
+}
+.bg-1 {
+  width: 100% !important;
+  height: 600px;
+  object-fit: cover;
+}
+
+.hero {
+  height: 650px;
+}
+
+.about {
+  height: 500px;
+}
+
+.about h3 {
+  color: var(--blue);
+}
+
+.skills {
+  height: 500px;
+}
